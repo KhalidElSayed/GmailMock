@@ -1,4 +1,4 @@
-package com.kelsayed.gmailmock.ui.theme
+package com.kelsayed.coreui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

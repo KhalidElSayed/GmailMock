@@ -1,4 +1,4 @@
-package com.kelsayed.gmailmock.ui.theme
+package com.kelsayed.coreui.theme
 
 import android.app.Activity
 import android.os.Build
